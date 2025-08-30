@@ -1,0 +1,1362 @@
+fileFormatVersion: 2
+guid: 1f487f69e5e76f74c855d2a897f1d61c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 935
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b815232c8b45295439b5716c614615a9
+      internalID: -599637778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 865
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f493d83145f097c449f46ca3d4e0a4e4
+      internalID: -48825538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 869
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b10f25ad9aa47c48b13f995b1ccff15
+      internalID: -108279828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_3
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 767
+        width: 72
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df8e522f00979364380fc4115d8cdab8
+      internalID: 1665120795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_4
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 807
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c88fe19399c87d24b9ebb9b20f74d87c
+      internalID: -1190801182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 637
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b48e2bf6661aca343b0a40e556dc4e2c
+      internalID: 777699211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_6
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 755
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba7b9af7e5338e1438246a18bee626da
+      internalID: 940359757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_7
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 648
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c6e9576ba5714841a1604d7f4243fb0
+      internalID: 844146188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_8
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 700
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 186d50f82c527ee4b941e0205e184e11
+      internalID: -1039813027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_9
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 639
+        width: 58
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8891e341c6c6df84b91906ae656b2080
+      internalID: 2131733685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 469
+        width: 166
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4b8b56079149254ba10b9b2cd40f451
+      internalID: -1483194040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_11
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 595
+        width: 76
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ffe059a468463b4896f447a4bee31ea
+      internalID: 1038309195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_12
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 611
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec96604c8dfdca439907b6739625695
+      internalID: -102943253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_13
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 571
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53dec967e829cfd48ab8e9457124d16f
+      internalID: -281113528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_14
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 571
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b8789099e62a004a85b508024711bc9
+      internalID: -213255928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 571
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2559e78cb73b6146931bed0a6344b72
+      internalID: -434349452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_16
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 540
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5001abbff14fa9e4e952abcca26ec813
+      internalID: -1447680302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_17
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 541
+        width: 76
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d82b755063c77e449adf48a2f1f54ace
+      internalID: 738545645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_18
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 411
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bb4add9b4f24144eaf358189feed0a7
+      internalID: 746611326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_19
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 489
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0495deb19eba9eb49af79808cdded633
+      internalID: 1242095696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_20
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 259
+        width: 176
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d09089c0fcebf2746af515c699a38e28
+      internalID: 1176274673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_21
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 403
+        width: 72
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a79f3478880f8114c97079eb0c9b5147
+      internalID: 1206592470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_22
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 411
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21dcc02a63f1ae74eaf2ca3b25b66a88
+      internalID: -1059863608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_23
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 354
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6833df42033999c489ceecf8c27b8fa7
+      internalID: -1039968694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_24
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 235
+        width: 166
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb1b32fe8af090c499a86a23d7e27d52
+      internalID: 1285507486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_25
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 307
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94a3cbefa1badb445a0416a9d3a3283e
+      internalID: -1167268173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_26
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 259
+        width: 72
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b25d4bfd41682194faeae88f3edac22d
+      internalID: -1474411021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_27
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 310
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cb1ecbd7c5fedb48991d532974c1ffa
+      internalID: 785706502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_28
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 268
+        width: 71
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63f896e6ad69f1a47b1c08ccf4138d97
+      internalID: -1574813816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_29
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 237
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c080010ba5b84d3429d53f6da0bbc21f
+      internalID: -1174765082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_30
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 176
+        width: 129
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a779f17e8ebcea44db32cc9dd32e2b4c
+      internalID: 1667851102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_31
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 273
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb9e3f6198c87244b8c4dbf6047d703c
+      internalID: -1468244431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_32
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1
+        width: 252
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0289323ed55293b41ab80363f948f070
+      internalID: 1995843335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_33
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 0
+        width: 233
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30d32bc1d29a03e47b7466b21a46f1aa
+      internalID: -891431664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_34
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 153
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9569823865eb6d48a7c091f7b207813
+      internalID: 217665957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_35
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 215
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 099da9f57c1318646b7cf740d1e57cd5
+      internalID: -641113756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_36
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 7
+        width: 133
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1416fdf413ece345ad16e531ea8aa32
+      internalID: -586954275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_37
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 153
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77404d71a46f34e4badab19c3e3db5c8
+      internalID: 803153741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_38
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 107
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a262954667fc3a45945ca594b72983a
+      internalID: 243526728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_39
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 165
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df869f64f113a9e44b55bac868f02842
+      internalID: -651560332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_40
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1
+        width: 154
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7a86fa324dba7f44a2b005ceb0a4a59
+      internalID: -983880364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_41
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 109
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5896cc6fc222844397ae9c2e1bb888e
+      internalID: -296740326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_42
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 109
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed11c223bb1610b468aff95e50c61f43
+      internalID: 613940182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_43
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 101
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ac078c43c772754a8d5029d68a12d04
+      internalID: 113043372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_44
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 9
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d39579343e7cdb146a22d90ad08232cd
+      internalID: 19059849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_45
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 69
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a52f8ec251f8d9f45ab4a4e71f00ae2e
+      internalID: 1118933271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_46
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 77
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a6d6b5272440434fb83cf1d1b4386de
+      internalID: -1086151303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_47
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 69
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7646badb45466c4baf43500a702724f
+      internalID: -418396800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_48
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 41
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d06d35798991c5c46a17b31e1bbd2962
+      internalID: 1548703790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_49
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 45
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dba9e2877da62a448a6e6ab779ed5f4a
+      internalID: -1308770095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_50
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 17
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d49953d264d3a42a66dcd75b201bc8
+      internalID: 709236764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_51
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 13
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac3de4e5db4d3fe4fa4de2bf65ea8002
+      internalID: 1445513850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DebugScreenCommonImageAtlas2_52
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 25
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 734118f10de24fc4f8e45c6e5d5ca0b9
+      internalID: 993900101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fd2c259d4b389c543ba574996b25ed43
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DebugScreenCommonImageAtlas2_0: -599637778
+      DebugScreenCommonImageAtlas2_1: -48825538
+      DebugScreenCommonImageAtlas2_10: -1483194040
+      DebugScreenCommonImageAtlas2_11: 1038309195
+      DebugScreenCommonImageAtlas2_12: -102943253
+      DebugScreenCommonImageAtlas2_13: -281113528
+      DebugScreenCommonImageAtlas2_14: -213255928
+      DebugScreenCommonImageAtlas2_15: -434349452
+      DebugScreenCommonImageAtlas2_16: -1447680302
+      DebugScreenCommonImageAtlas2_17: 738545645
+      DebugScreenCommonImageAtlas2_18: 746611326
+      DebugScreenCommonImageAtlas2_19: 1242095696
+      DebugScreenCommonImageAtlas2_2: -108279828
+      DebugScreenCommonImageAtlas2_20: 1176274673
+      DebugScreenCommonImageAtlas2_21: 1206592470
+      DebugScreenCommonImageAtlas2_22: -1059863608
+      DebugScreenCommonImageAtlas2_23: -1039968694
+      DebugScreenCommonImageAtlas2_24: 1285507486
+      DebugScreenCommonImageAtlas2_25: -1167268173
+      DebugScreenCommonImageAtlas2_26: -1474411021
+      DebugScreenCommonImageAtlas2_27: 785706502
+      DebugScreenCommonImageAtlas2_28: -1574813816
+      DebugScreenCommonImageAtlas2_29: -1174765082
+      DebugScreenCommonImageAtlas2_3: 1665120795
+      DebugScreenCommonImageAtlas2_30: 1667851102
+      DebugScreenCommonImageAtlas2_31: -1468244431
+      DebugScreenCommonImageAtlas2_32: 1995843335
+      DebugScreenCommonImageAtlas2_33: -891431664
+      DebugScreenCommonImageAtlas2_34: 217665957
+      DebugScreenCommonImageAtlas2_35: -641113756
+      DebugScreenCommonImageAtlas2_36: -586954275
+      DebugScreenCommonImageAtlas2_37: 803153741
+      DebugScreenCommonImageAtlas2_38: 243526728
+      DebugScreenCommonImageAtlas2_39: -651560332
+      DebugScreenCommonImageAtlas2_4: -1190801182
+      DebugScreenCommonImageAtlas2_40: -983880364
+      DebugScreenCommonImageAtlas2_41: -296740326
+      DebugScreenCommonImageAtlas2_42: 613940182
+      DebugScreenCommonImageAtlas2_43: 113043372
+      DebugScreenCommonImageAtlas2_44: 19059849
+      DebugScreenCommonImageAtlas2_45: 1118933271
+      DebugScreenCommonImageAtlas2_46: -1086151303
+      DebugScreenCommonImageAtlas2_47: -418396800
+      DebugScreenCommonImageAtlas2_48: 1548703790
+      DebugScreenCommonImageAtlas2_49: -1308770095
+      DebugScreenCommonImageAtlas2_5: 777699211
+      DebugScreenCommonImageAtlas2_50: 709236764
+      DebugScreenCommonImageAtlas2_51: 1445513850
+      DebugScreenCommonImageAtlas2_52: 993900101
+      DebugScreenCommonImageAtlas2_6: 940359757
+      DebugScreenCommonImageAtlas2_7: 844146188
+      DebugScreenCommonImageAtlas2_8: -1039813027
+      DebugScreenCommonImageAtlas2_9: 2131733685
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
